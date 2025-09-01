@@ -1,0 +1,246 @@
+.contenedor{
+    width: 600px;
+    height: 600px;
+    background-color: rgb(106, 226, 247);
+    position: absolute;
+    left: 50px;
+}
+.brazo1{
+    background-color: orange;
+    width: 150px;
+    height: 20px;
+    position: relative;
+    left: 59px;
+    top: 320px;
+    border-style: solid;
+    border-color: black;
+}
+.brazo2{
+    background-color: orange;
+    width: 150px;
+    height: 20px;
+    position: relative;
+    left: 382px;
+    top: 300px;
+    border-style: solid;
+    border-color: black;
+}
+.base{
+    background-color: brown;
+    width: 140px;
+    height: 15px;
+    position: absolute;
+    left: 222px;
+    top: 145px;
+    border-style: solid;
+    border-color: black;
+}
+.sombrero{
+    background-color: brown;
+    width: 80px;
+    height:80px;
+    position: absolute;
+    left: 250px;
+    top: 65px;
+    border-style: solid;
+    border-color: black;
+}
+.cabeza{
+    background-color: white;
+    width: 150px;
+    height: 120px;
+    position: absolute;
+    border-radius: 50%;
+    left: 220px;
+    top: 160px;
+    border-style: solid;
+    border-color: black;
+}
+.ojo1{
+    background-color: black;
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    border-radius: 50%;
+    left: 30px;
+    top: 40px;
+}
+.ojo2{
+    background-color: black;
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    border-radius: 50%;
+    left: 90px;
+    top: 40px;
+}
+.nariz{
+    background-color: orange;
+    width: 90px;
+    height: 10px;
+    position: absolute;
+    left: 25px;
+    top: 80px;
+    border-style: solid;
+    border-color: black;
+}
+.cuerpo{
+    background-color: white;
+    width: 180px;
+    height: 130px;
+    position: absolute;
+    border-radius: 50%;
+    left: 205px;
+    top: 275px;
+    border-style: solid;
+    border-color: black;
+}
+.boton1{
+    background-color: rgb(165, 4, 4);
+    width: 18px;
+    height: 18px;
+    position: absolute;
+    border-radius: 50%;
+    left: 80px;
+    top: 20px;
+    border-style: solid;
+    border-color: black;
+}
+.boton2{
+    background-color: rgb(165, 4, 4);
+    width: 18px;
+    height: 18px;
+    position: absolute;
+    border-radius: 50%;
+    left: 80px;
+    top: 55px;
+      border-style: solid;
+    border-color: black;
+}
+.boton3{
+    background-color: rgb(165, 4, 4);
+    width: 18px;
+    height: 18px;
+    position: absolute;
+    border-radius: 50%;
+    left: 80px;
+    top: 90px;
+      border-style: solid;
+    border-color: black;
+}
+.piernas{
+    background-color: white;
+    width: 220px;
+    height: 170px;
+    position: absolute;
+    border-radius: 50%;
+    left: 190px;
+    top: 400px;
+    border-style: solid;
+    border-color: black;
+}
+footer{
+    background-color: white;
+    padding: 14PX;
+    width: 500px;
+    position: absolute;
+    top: 572px;
+    left: 33px;
+    border-radius: 100px 100px 0px 0px;
+    border-style: solid solid none solid;
+    border-color: black;
+}
+.copo1{
+    background-color: white;
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    top: 99px;
+    left: 60px;
+}
+.copo2{
+     background-color: white;
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    top: 400px;
+    left: 100px;
+}
+.copo3{
+     background-color: white;
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    top: 280px;
+    left: 150px;
+
+}
+.copo4{
+     background-color: white;
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+     top: 200px;
+    left: 90px;
+}
+.copo5{
+     background-color: white;
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+     top: 500px;
+    left: 20px;
+
+}
+.copo6{
+     background-color: white;
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+     top: 280px;
+    left: 450px;
+}
+.copo7{
+     background-color: white;
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+     top: 100px;
+    left: 500px;
+
+}
+.copo8{
+     background-color: white;
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+      top: 400px;
+    left: 500px;
+}
+.copo9{
+     background-color: white;
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+      top: 20px;
+    left: 350px;
+}
+.copo10{
+     background-color: white;
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+      top: 550px;
+    left: 450px;
+
+}
